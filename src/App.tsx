@@ -1862,7 +1862,7 @@ function OriginalApp() {
     <div className={`${currentView === 'dashboard' ? 'h-screen overflow-hidden' : 'min-h-screen'} w-full bg-black relative flex flex-col items-center justify-center gap-4 text-white ${theme === 'light' ? 'light-mode' : ''}`} >
       <header className="absolute top-0 left-0 right-0 h-[72px] flex items-center justify-between px-4 sm:px-6 w-full z-40 pointer-events-none" dir="ltr">
         <div className="flex items-center justify-start gap-2.5 text-lg text-white font-sans pointer-events-auto cursor-pointer w-auto sm:w-[200px] flex-shrink-0 select-none" onClick={() => { if (currentUserId && currentView === 'dashboard') { return; } else if (currentUserId) { setCurrentView('dashboard'); } else { setCurrentView('home'); } }}>
-          <img src="/logo.png" className="w-8 h-8 rounded-lg object-cover border border-white/10 shadow-[0_0_10px_rgba(255,255,255,0.1)] active:scale-95 transition-all" alt="Inter Storage Logo" />
+          <img src="./logo.png" className="w-8 h-8 rounded-lg object-cover border border-white/10 shadow-[0_0_10px_rgba(255,255,255,0.1)] active:scale-95 transition-all" alt="Inter Storage Logo" />
           <span className="font-semibold text-white tracking-tight">Inter Storage</span>
         </div>
 
@@ -2050,7 +2050,7 @@ function OriginalApp() {
           <div className="flex flex-col items-center gap-4 mb-4">
             <div className="relative">
               <div className="absolute inset-0 bg-cyan-500/20 blur-2xl rounded-full" />
-              <img src="/logo.png" className="relative w-32 h-32 sm:w-36 sm:h-36 rounded-3xl object-cover shadow-[0_0_40px_rgba(34,211,238,0.25)] border border-cyan-500/30 hover:scale-105 duration-500 transition-transform cursor-pointer" alt="Inter Storage Logo" />
+              <img src="./logo.png" className="relative w-32 h-32 sm:w-36 sm:h-36 rounded-3xl object-cover shadow-[0_0_40px_rgba(34,211,238,0.25)] border border-cyan-500/30 hover:scale-105 duration-500 transition-transform cursor-pointer" alt="Inter Storage Logo" />
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mt-4 font-sans bg-clip-text text-transparent bg-gradient-to-b from-white to-gray-400">Inter Storage</h1>
             <p className="text-gray-400 text-sm leading-relaxed max-w-[280px]" dir={displayLang === 'ar' ? 'rtl' : 'ltr'}>
@@ -4397,7 +4397,7 @@ className={`bg-transparent px-3 text-sm font-medium transition-colors outline-no
 
             <div className="relative mb-6">
               <div className="absolute inset-0 bg-cyan-500/20 blur-xl rounded-full animate-pulse" />
-              <img src="/logo.png" className="relative w-24 h-24 rounded-3xl object-cover border border-cyan-500/30 shadow-[0_0_25px_rgba(34,211,238,0.25)]" alt="Inter Storage Logo" />
+              <img src="./logo.png" className="relative w-24 h-24 rounded-3xl object-cover border border-cyan-500/30 shadow-[0_0_25px_rgba(34,211,238,0.25)]" alt="Inter Storage Logo" />
               <div className="absolute -bottom-1 -right-1 bg-cyan-500 text-black rounded-full p-2 border-4 border-[#0c0c0c] shadow-lg flex items-center justify-center">
                 <Download size={14} strokeWidth={3} className="text-black animate-bounce" />
               </div>

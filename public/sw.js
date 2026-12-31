@@ -1,8 +1,8 @@
 const CACHE_NAME = 'inter-storage-v1';
 const ASSETS_TO_CACHE = [
-  '/',
-  '/index.html',
-  '/logo.png'
+  './',
+  './index.html',
+  './logo.png'
 ];
 
 self.addEventListener('install', (event) => {

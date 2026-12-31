@@ -7,19 +7,19 @@
     <title>Inter Storage</title>
 
     <!-- Brand Icon -->
-    <link rel="apple-touch-icon" href="/logo.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/logo.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/logo.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/logo.png" />
-    <link rel="icon" type="image/png" sizes="512x512" href="/logo.png" />
-    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="./logo.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./logo.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./logo.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./logo.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="./logo.png" />
+    <link rel="manifest" href="./manifest.json">
     <meta name="theme-color" content="#111111">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('/sw.js')
+                navigator.serviceWorker.register('./sw.js')
                     .then(function(reg) { console.log('SW Registered'); })
                     .catch(function(err) { console.log('SW Registration Failed', err); });
             });
