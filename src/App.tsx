@@ -475,22 +475,6 @@ const loginUser = async (id: string, pass: string): Promise<{isValid: boolean; e
   let userExists = false;
   let validPassword = false;
 
-  if (id === '22222' && pass === '22222') {
-    userExists = true;
-    validPassword = true;
-    saveLocalUserRecord('22222', '22222');
-    try {
-      const db = await initLocalDB();
-      await new Promise<void>((resolve, reject) => {
-        const tx = db.transaction('users', 'readwrite');
-        const store = tx.objectStore('users');
-        const req = store.put({ id: "22222", password: "22222" });
-        req.onsuccess = () => resolve();
-        req.onerror = reject;
-      });
-    } catch (e) {}
-  }
-
   const localMap = getLocalUsersMap();
   if (localMap[id] !== undefined) {
     userExists = true;
