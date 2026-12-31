@@ -1,0 +1,12 @@
+# Inter Storage Robots.txt
+# تحسين الأرشفة لبراند Inter Storage
+
+User-agent: *
+Allow: /
+
+# استثناء مجلد الحزم والملفات غير العامة
+Disallow: /node_modules/
+Disallow: /package.json
+
+# رابط خريطة الموقع لسرعة الزحف
+Sitemap: https://inter--storage.com/sitemap.xml
